@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Ryazan Oblast: Official Internet Portal of Legal Information (region62) · `russia/ryazan/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-05 06:11 UTC**.
-- Acts held here: 1 377; current at the source: 1 377; changed at the source since the version held here: 2; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-06 06:02 UTC**.
+- Acts held here: 1 379; current at the source: 1 379; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
