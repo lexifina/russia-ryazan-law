@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:23:26Z",
+ "generated": "2026-12-07T06:20:07Z",
  "latest": {
   "pravo-ryazan|russia/ryazan/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1379,
     "source_in_scope": 1379
    },
-   "check_id": "ru-pravo-ryazan-20261206T060156Z",
+   "check_id": "ru-pravo-ryazan-20261207T055721Z",
    "commits": null,
    "corpus": "russia/ryazan/acts",
    "error": null,
-   "finished": "2026-12-06T06:02:32Z",
+   "finished": "2026-12-07T05:57:57Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region62: 1379 law-type documents listed (every page read); 1379 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1379 law-type documents in block region62; newest published 2026-12-04",
    "source": "pravo-ryazan",
-   "started": "2026-12-06T06:01:56Z",
+   "started": "2026-12-07T05:57:21Z",
    "unexplained": 0,
    "update": {
     "parts": []
