@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ryazan Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:57 UTC, Ryazan Oblast: Official Internet Portal of Legal Information (region62): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 05:57 UTC, Ryazan Oblast: Official Internet Portal of Legal Information (region62): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ryazan Oblast: Official Internet Portal of Legal Information (region62)](http://publication.pravo.gov.ru/documents/block/region62) | `zakony-<year>/` | daily | 2026-12-07 05:57 UTC | no change | watched |
+| [Ryazan Oblast: Official Internet Portal of Legal Information (region62)](http://publication.pravo.gov.ru/documents/block/region62) | `zakony-<year>/` | daily | 2026-12-08 05:57 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:57](checks/2026-12.md#ru-pravo-ryazan-20261208t055712z) | pravo-ryazan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-07 05:57](checks/2026-12.md#ru-pravo-ryazan-20261207t055721z) | pravo-ryazan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 06:01](checks/2026-12.md#ru-pravo-ryazan-20261206t060156z) | pravo-ryazan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 06:10](checks/2026-12.md#ru-pravo-ryazan-20261205t061052z) | pravo-ryazan | 10 | 2 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ryazan-law/compare/ca3e05a85dd3...0ada943e4a8e) |
