@@ -3777,12 +3777,21 @@
     },
     {
      "from": "2026-12-04",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-08",
+     "status": "replaced",
      "text_as_of": null,
      "units": 73,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region62",
      "sha256": "0d64163b5d8c79f32fdec8146554e4527c4d189f8b7f7253e810c5e9016cec07"
+    },
+    {
+     "from": "2026-12-09",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 74,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region62",
+     "sha256": "0ce525049201096a97440861044b16e450d71678797249f29b22c715d54bfecf"
     }
    ]
   }
