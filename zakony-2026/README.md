@@ -1,6 +1,6 @@
 # Ryazan Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 30 versions, from 2026-02-05 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region62>
+Законы 2026 · 31 versions, from 2026-02-05 (latest in force: 2026-12-09) · <http://publication.pravo.gov.ru/documents/block/region62>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -75,5 +75,6 @@
 | Закон № 71-ОЗ | [71-oz.md](71-oz.md) | 1 | 2026-12-03 |
 | Закон № 72-ОЗ | [72-oz.md](72-oz.md) | 1 | 2026-12-04 |
 | Закон № 73-ОЗ | [73-oz.md](73-oz.md) | 1 | 2026-12-04 |
+| Закон № 74-ОЗ | [74-oz.md](74-oz.md) | 1 | 2026-12-09 |
 | Закон № 8-ОЗ | [8-oz.md](8-oz.md) | 1 | 2026-04-24 |
 | Закон № 9-ОЗ | [9-oz.md](9-oz.md) | 1 | 2026-04-27 |
