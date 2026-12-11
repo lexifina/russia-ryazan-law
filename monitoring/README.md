@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Ryazan Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:41 UTC, Ryazan Oblast: Official Internet Portal of Legal Information (region62): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:05 UTC, Ryazan Oblast: Official Internet Portal of Legal Information (region62): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Ryazan Oblast: Official Internet Portal of Legal Information (region62)](http://publication.pravo.gov.ru/documents/block/region62) | `zakony-<year>/` | daily | 2026-12-10 00:41 UTC | no change | watched |
+| [Ryazan Oblast: Official Internet Portal of Legal Information (region62)](http://publication.pravo.gov.ru/documents/block/region62) | `zakony-<year>/` | daily | 2026-12-10 00:41 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:05](checks/2026-12.md#ru-pravo-ryazan-20261211t150535z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:05](checks/2026-12.md#ru-pravo-ryazan-20261211t140542z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:05](checks/2026-12.md#ru-pravo-ryazan-20261211t130557z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:05](checks/2026-12.md#ru-pravo-ryazan-20261211t120541z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:20](checks/2026-12.md#ru-pravo-ryazan-20261211t112030z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:05](checks/2026-12.md#ru-pravo-ryazan-20261211t100532z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:05](checks/2026-12.md#ru-pravo-ryazan-20261211t090535z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:13](checks/2026-12.md#ru-pravo-ryazan-20261211t051326z) | pravo-ryazan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:40](checks/2026-12.md#ru-pravo-ryazan-20261210t004053z) | pravo-ryazan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:49](checks/2026-12.md#ru-pravo-ryazan-20261209t154901z) | pravo-ryazan | 10 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-ryazan-law/compare/04120ff558f4...116ff5211215) |
 | [2026-12-08 05:57](checks/2026-12.md#ru-pravo-ryazan-20261208t055712z) | pravo-ryazan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
