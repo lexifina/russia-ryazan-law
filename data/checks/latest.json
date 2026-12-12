@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:10:07Z",
+ "generated": "2026-12-12T15:09:53Z",
  "latest": {
   "pravo-ryazan|russia/ryazan/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-ryazan-20261211T150535Z",
+   "check_id": "ru-pravo-ryazan-20261212T150522Z",
    "commits": null,
    "corpus": "russia/ryazan/acts",
    "error": "RuntimeError: russia-ryazan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:36Z",
+   "finished": "2026-12-12T15:05:23Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-ryazan",
-   "started": "2026-12-11T15:05:35Z",
+   "started": "2026-12-12T15:05:22Z",
    "unexplained": 0,
    "verify": null
   }
